@@ -5524,12 +5524,6 @@
 		(uuid "31707901-e309-4e04-a4c3-a4c278fa9da3")
 	)
 	(junction
-		(at 166.37 187.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "33af55a5-e55d-4309-9d3d-88a16c3a3abc")
-	)
-	(junction
 		(at 179.07 41.91)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5552,12 +5546,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5776af17-560c-4f5f-a3ba-4d1c2bd9f869")
-	)
-	(junction
-		(at 166.37 177.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "719cbc23-58f5-4c9f-b115-6673a16d6be2")
 	)
 	(junction
 		(at 135.89 189.23)
@@ -5726,16 +5714,6 @@
 			(type default)
 		)
 		(uuid "161e976a-326d-46e4-aaa3-de550fa1f634")
-	)
-	(wire
-		(pts
-			(xy 166.37 177.8) (xy 166.37 179.07)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1654e515-d7cd-4fbd-b815-5ddd256233d0")
 	)
 	(wire
 		(pts
@@ -6886,16 +6864,6 @@
 			(type default)
 		)
 		(uuid "f944fbe3-87b6-4759-a39b-c620daa27ebf")
-	)
-	(wire
-		(pts
-			(xy 166.37 186.69) (xy 166.37 187.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f9a5e6e4-5d41-48cf-9949-1332b9d81cf0")
 	)
 	(wire
 		(pts
@@ -10024,7 +9992,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "4.7n"
+		(property "Value" "100n"
 			(at 93.98 144.7799 0)
 			(effects
 				(font
@@ -10941,7 +10909,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "1k5"
 			(at 19.05 33.0199 0)
 			(effects
 				(font
@@ -11011,7 +10979,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "330n"
+		(property "Value" "100n"
 			(at 39.37 39.3699 0)
 			(effects
 				(font
@@ -11399,75 +11367,6 @@
 			(project ""
 				(path "/b2224bdc-23e4-46f8-b34c-14f5b8a50a1b"
 					(reference "U2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 166.37 182.88 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(uuid "a5a33355-3bf4-4b9d-96f6-3bbec9c3d170")
-		(property "Reference" "C3"
-			(at 170.18 181.6099 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 170.18 184.1499 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 167.3352 186.69 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 166.37 182.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 166.37 182.88 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(pin "2"
-			(uuid "47bd96bc-055c-48cb-92d8-e4b554aa14cd")
-		)
-		(pin "1"
-			(uuid "9b4f3c48-c00e-4776-acac-4204fcc0ac71")
-		)
-		(instances
-			(project ""
-				(path "/b2224bdc-23e4-46f8-b34c-14f5b8a50a1b"
-					(reference "C3")
 					(unit 1)
 				)
 			)
